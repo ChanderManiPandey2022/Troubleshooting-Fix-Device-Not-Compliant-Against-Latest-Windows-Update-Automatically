@@ -2,4 +2,6 @@ Troubleshooting  & Fix Device Not Compliant Against Latest Windows Update Automa
 
 
 Script Link:
+https://github.com/ChanderManiPandey2022/Troubleshooting-Fix-Device-Not-Compliant-Against-Latest-Windows-Update-Automatically/releases/download/V1.0/Intune_Windows_Update_Patching_Proactive_Remedation_Script.zip
+
 
